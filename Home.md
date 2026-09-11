@@ -1,6 +1,6 @@
-# Household Tasks — Help
+# Corbee — Help
 
-Welcome! This wiki covers how to use Household Tasks. Pick a topic below.
+Welcome! This wiki covers how to use Corbee. Pick a topic below.
 
 ## Getting started
 - [Sign up](Sign-up)
